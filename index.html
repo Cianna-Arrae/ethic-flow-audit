@@ -1,0 +1,122 @@
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+  .sa-wrap { background: #0e110d; padding: 48px 32px; font-family: 'DM Sans', sans-serif; color: #e4ead8; }
+  .sa-section-label { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #7ecb8f; margin-bottom: 32px; display: flex; align-items: center; gap: 10px; }
+  .sa-section-label::after { content: ''; flex: 1; height: 0.5px; background: rgba(126,203,143,0.2); }
+  .sa-intro { font-size: 14px; color: rgba(228,234,216,0.58); line-height: 1.8; max-width: 580px; margin-bottom: 32px; }
+  .sa-email-frame { background: #f7f5f0; border-radius: 6px; overflow: hidden; border: 0.5px solid rgba(255,255,255,0.08); }
+  .sa-email-header { background: #1a1f19; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; }
+  .sa-email-dots { display: flex; gap: 6px; }
+  .sa-email-dots span { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.15); }
+  .sa-email-label { font-size: 11px; color: rgba(228,234,216,0.3); letter-spacing: 0.1em; }
+  .sa-email-meta { background: #f0ede6; padding: 14px 24px; border-bottom: 1px solid #e0ddd6; }
+  .sa-email-from { font-size: 12px; color: #555; margin-bottom: 4px; }
+  .sa-email-subject { font-size: 13px; font-weight: 500; color: #1a1a1a; }
+  .sa-email-body { padding: 0; background: #ffffff; }
+  .sa-report-header { background: #1a1f19; padding: 18px 28px; display: flex; align-items: center; justify-content: space-between; }
+  .sa-report-title { font-family: 'DM Sans', sans-serif; font-size: 15px; font-weight: 500; color: #e4ead8; }
+  .sa-report-date { font-size: 11px; color: rgba(228,234,216,0.4); }
+  .sa-logo { font-size: 11px; color: #7ecb8f; letter-spacing: 0.06em; border: 0.5px solid rgba(126,203,143,0.4); padding: 4px 10px; border-radius: 2px; font-weight: 500; }
+  .sa-report-body { padding: 24px 28px; }
+  .sa-report-intro { font-size: 13px; color: #555; line-height: 1.75; margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid #eee; }
+  .sa-section-header { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; }
+  .sa-section-icon { width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 11px; flex-shrink: 0; }
+  .sa-section-icon.green { background: #e6f4ea; color: #2d7a3e; }
+  .sa-section-icon.red { background: #fdecea; color: #b91c1c; }
+  .sa-section-icon.amber { background: #fef3e2; color: #92600a; }
+  .sa-section-title { font-size: 13px; font-weight: 500; color: #1a1a1a; letter-spacing: 0.04em; }
+  .sa-finding { margin-bottom: 16px; padding: 14px 16px; background: #f9f8f5; border-radius: 4px; border-left: 2px solid #e0ddd6; }
+  .sa-finding.strength { border-left-color: #4caf6e; }
+  .sa-finding.flag { border-left-color: #e05252; }
+  .sa-finding.opp { border-left-color: #e8a020; }
+  .sa-finding-name { font-size: 12px; font-weight: 500; color: #1a1a1a; margin-bottom: 5px; }
+  .sa-finding-body { font-size: 12px; color: #555; line-height: 1.65; }
+  .sa-cta-block { margin-top: 20px; padding: 16px 20px; background: #f0ede6; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; }
+  .sa-cta-text { font-size: 12px; color: #444; }
+  .sa-cta-link { font-size: 12px; font-weight: 500; color: #2d7a3e; border-bottom: 1px solid rgba(45,122,62,0.3); padding-bottom: 1px; }
+  .sa-caption { font-size: 12px; color: rgba(228,234,216,0.35); margin-top: 14px; font-style: italic; }
+</style>
+
+<h2 style="position:absolute;left:-9999px">Sample Ethic Flow audit report email output</h2>
+
+<div class="sa-wrap">
+  <div class="sa-section-label">
+    <i class="ti ti-mail-opened" aria-hidden="true"></i>
+    Sample audit output
+  </div>
+  <p class="sa-intro">Every submission triggered a fully automated email within minutes. Here's a real audit the pipeline generated — structured, specific, and written in a consistent consulting voice without any human review.</p>
+
+  <div class="sa-email-frame">
+    <div class="sa-email-header">
+      <div class="sa-email-dots"><span></span><span></span><span></span></div>
+      <span class="sa-email-label">Delivered via Brevo · automated</span>
+    </div>
+    <div class="sa-email-meta">
+      <div class="sa-email-from">From: Cianna @ Growth Ethic &lt;hello@growthethicexperts.com&gt;</div>
+      <div class="sa-email-subject">Your Ethic Flow UX Audit Report is here</div>
+    </div>
+    <div class="sa-email-body">
+      <div class="sa-report-header">
+        <div>
+          <div class="sa-report-title">Ethic Flow – UX Audit Report</div>
+          <div class="sa-report-date">Generated: 2025-05-28 14:35</div>
+        </div>
+        <div class="sa-logo">growth | ethic</div>
+      </div>
+      <div class="sa-report-body">
+        <p class="sa-report-intro">This mini-audit was generated by Ethic Flow based on your screenshot and answers from our intake survey. It's designed to give you fast, focused, and honest feedback on what's working and what might be holding your site back.</p>
+
+        <div class="sa-section-header">
+          <div class="sa-section-icon green"><i class="ti ti-check" aria-hidden="true"></i></div>
+          <span class="sa-section-title">3 Strengths</span>
+        </div>
+        <div class="sa-finding strength">
+          <div class="sa-finding-name">Emotional resonance</div>
+          <div class="sa-finding-body">Your site speaks directly to the heart. Real images showing smiling volunteers and community impact build trust with mission-driven users exactly right.</div>
+        </div>
+        <div class="sa-finding strength">
+          <div class="sa-finding-name">Clear mission statement</div>
+          <div class="sa-finding-body">Right at the start, you lay out your mission with clarity and pride — no ambiguity about who you are or what you stand for. Key for engaging supporters.</div>
+        </div>
+        <div class="sa-finding strength">
+          <div class="sa-finding-name">Simple donation process</div>
+          <div class="sa-finding-body">Clean design, easy-to-understand options, and direct calls-to-action. Makes giving feel accessible and impactful.</div>
+        </div>
+
+        <div class="sa-section-header" style="margin-top: 20px;">
+          <div class="sa-section-icon red"><i class="ti ti-alert-triangle" aria-hidden="true"></i></div>
+          <span class="sa-section-title">3 Red Flags</span>
+        </div>
+        <div class="sa-finding flag">
+          <div class="sa-finding-name">Color contrast issues</div>
+          <div class="sa-finding-body">The red background with white text is intense and may cause readability problems. Accessibility needs a boost here to ensure inclusivity.</div>
+        </div>
+        <div class="sa-finding flag">
+          <div class="sa-finding-name">Navigation overload</div>
+          <div class="sa-finding-body">There's a lot happening above the fold. Multiple images and dense text can overwhelm users — more whitespace would guide the journey more intuitively.</div>
+        </div>
+        <div class="sa-finding flag">
+          <div class="sa-finding-name">Lack of hierarchical structure</div>
+          <div class="sa-finding-body">Text and visuals lack clear hierarchy. Defining headings, subheadings, and body text more distinctly will improve readability and focus attention where it matters.</div>
+        </div>
+
+        <div class="sa-section-header" style="margin-top: 20px;">
+          <div class="sa-section-icon amber"><i class="ti ti-sparkles" aria-hidden="true"></i></div>
+          <span class="sa-section-title">1 Key Opportunity</span>
+        </div>
+        <div class="sa-finding opp">
+          <div class="sa-finding-name">Streamline the user journey</div>
+          <div class="sa-finding-body">Create more breathing room in your layout. Break up text-heavy sections, use subheadings, and adopt a more balanced color palette. This guides your audience effortlessly through the story you want to tell.</div>
+        </div>
+
+        <div class="sa-cta-block">
+          <span class="sa-cta-text">Need support implementing these insights?</span>
+          <span class="sa-cta-link">Book a 1:1 strategy session →</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="sa-caption">Real output from a live submission. Pipeline ran fully automated — no human review between form submission and inbox delivery.</p>
+</div>
